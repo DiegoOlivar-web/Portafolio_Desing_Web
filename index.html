@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Agencia Inside - Clon</title>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header class="navbar">
+            <div class="logo">
+                <div class="logo-circle">
+                    <img src="icons/logo.png" alt="Logo Agencia">
+                </div>
+            </div>
+            <nav class="nav-links" id="navMenu">
+                <a href="#sobre_nosotros">SOBRE NOSOTROS</a>
+                <a href="#conocenos">CONÓCENOS</a>
+                <a href="#servicios">SERVICIOS</a>
+                <a href="#proyectos">PROYECTOS</a>
+                <a href="#contacto">CONTACTO</a>
+            </nav>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <main>
+            <section class="hero swiper heroSwiper">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide hero-slide">
+                        <div class="hero-video-bg">
+                            <video class="hero-video" autoplay muted loop playsinline>
+                                <source src="video/portada1.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="hero-overlay"></div>
+                        <div class="hero-hashtag">#DondeLasMarcasTomanProtagonismo</div>
+                        <div class="hero-content">
+                            <h2>Cada <span class="text-red">MARCA</span> tiene una historia</h2>
+                            <h2>nosotros la <span class="text-red">LLEVAMOS A ESCENA</span></h2>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide hero-slide">
+                        <div class="hero-video-bg">
+                            <video class="hero-video" autoplay muted loop playsinline>
+                                <source src="video/portada2.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <h1 class="text-red">PLANIFICAMOS</h1>
+                            <h2>TU MARCA</h2>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide hero-slide">
+                        <div class="hero-video-bg">
+                            <video class="hero-video" autoplay muted loop playsinline>
+                                <source src="video/portada3.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <h1 class="text-red">PRODUCIMOS</h1>
+                            <h2>TU CONTENIDO</h2>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide hero-slide">
+                        <div class="hero-video-bg">
+                            <video class="hero-video" autoplay muted loop playsinline>
+                                <source src="video/portada4.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <h1 class="text-red">LANZAMOS</h1>
+                            <h2>AL MUNDO DIGITAL</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </section>
+            <br/>
+            <!--SOBRE NOSOTROS-->
+            <section id="sobre_nosotros" class="section-video">
+                <video class="section-video-bg" autoplay muted loop playsinline>
+                    <source src="video/sobre-nosotros.mp4" type="video/mp4">
+                </video>
+                <div class="section-overlay"></div>
+                <div class="section-content">
+                    <h2>SOBRE NOSOTROS</h2>
+                    <p>Somos un Estudio Creativo que impulsa marcas con estrategia, creatividad y contenido que conecta.
+                        En RODAJE 360 trabajamos para generar resultados que realmente marquen la diferencia.</p>
+                </div>
+            </section>
+            <!--Somos RODAJE 360-->
+            <section class="row-two">
+                <article class="card section-video">
+                    <video class="section-video-bg" autoplay muted loop playsinline>
+                        <source src="video/somos-rodaje-360.mp4" type="video/mp4">
+                    </video>
+                    <div class="section-overlay"></div>
+                    <div class="card-content">
+                        <h3 id="conocenos">SOMOS RODAJE 360</h3>
+                        <p">Un equipo multidisciplinario que acompaña todo el proceso de la idea al lanzamiento.</p>
+                    </div>
+                </article>
+
+                <article class="card section-video">
+                    <video class="section-video-bg" autoplay muted loop playsinline>
+                        <source src="video/que-logramos.mp4" type="video/mp4">
+                    </video>
+                    <div class="section-overlay"></div>
+                    <div class="card-content">
+                        <h3>¿QUÉ LOGRAMOS?</h3>
+                        <p>Posicionamiento de marca, engagement, leads calificados y presencia sólida en digital.</p>
+                    </div>
+                </article>
+            </section>
+            <!--Servicios-->
+            <section id="servicios" class="servicios">
+                <h2>NUESTROS SERVICIOS</h2>
+                <div class="services-grid">
+                    <article class="service-card"><img src="img/branding-diseño.jpg" alt="Branding">
+                        <h4>Branding & Diseño</h4>
+                        <p>Creación de identidad visual y narrativas de marca.</p>
+                    </article>
+                    <article class="service-card"><img src="servicios/servicio-2.jpg" alt="Estrategia">
+                        <h4>Estrategia de Contenido</h4>
+                        <p>Planificación de publicaciones para impacto real.</p>
+                    </article>
+                    <article class="service-card"><img src="servicios/servicio-3.jpg" alt="Producción">
+                        <h4>Producción Audiovisual</h4>
+                        <p>Video y fotografía profesional con calidad broadcast.</p>
+                    </article>
+                    <article class="service-card"><img src="servicios/servicio-4.jpg" alt="Fotografía">
+                        <h4>Fotografía</h4>
+                        <p>Contenido visual premium para tu negocio.</p>
+                    </article>
+                    <article class="service-card"><img src="servicios/servicio-5.jpg" alt="Lanzamiento">
+                        <h4>Lanzamiento de Campañas</h4>
+                        <p>Ejecución y optimización para cada etapa del funnel.</p>
+                    </article>
+                </div>
+            </section>
+            <!--Proyectos-->
+            <section id="especializamos" class="section-video" id="#proyectos">
+                <video class="section-video-bg" autoplay muted loop playsinline>
+                    <source src="video/nos-especializamos.mp4" type="video/mp4">
+                </video>
+                <div class="section-overlay"></div>
+                <div class="section-content">
+                    <h2>NOS ESPECIALIZAMOS</h2>
+                    <p>El RESULTADO de creatividad, estrategia y un gran rodaje.</p>
+                    <button class="btn-primary" onclick="window.location.href='portafolio.html'">VER PROYECTOS</button>
+                </div>
+            </section>
+            <!--Marcas-->
+            <section id="experiencia" class="experiencia-section">
+                <div class="experiencia-texto">
+                    <h2 id="proyectos">NUESTRA EXPERIENCIA...</h2>
+                    <p>Algunos de los clientes que nos han dejado trabajar desde el corazón de sus marcas.</p>
+                </div>
+                <div class="swiper clientes-carousel">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="marcas/logo_amarelly.png" alt="Marca 1"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_boomglozz.png" alt="Marca 2"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_bunker-xtreme.png" alt="Marca 3"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_creators-studio.png" alt="Marca 4"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_d.png" alt="Marca 5"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_ditto.png" alt="Marca 6"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_drys-company.png" alt="Marca 7"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_pravi-urban-home.png" alt="Marca 8"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_red-bull.png" alt="Marca 9"></div>
+                        <div class="swiper-slide"><img src="marcas/logo_zenia.png" alt="Marca 10"></div>
+                        <div class="swiper-slide"><img src="marcas/bohemio.png" alt="Marca 11"></div>
+                        <div class="swiper-slide"><img src="marcas/dental.png" alt="Marca 12"></div>
+                        <div class="swiper-slide"><img src="marcas/green.png" alt="Marca 13"></div>
+                        <div class="swiper-slide"><img src="marcas/usa-importers.png" alt="Marca 14"></div>
+                        <div class="swiper-slide"><img src="marcas/transmac.png" alt="Marca 15"></div>
+                        <div class="swiper-slide"><img src="marcas/platinum-plaza.png" alt="Marca 16"></div>
+                        <div class="swiper-slide"><img src="marcas/pizennas.png" alt="Marca 16"></div>
+                    </div>
+                </div>
+            </section>
+            <!-- Contacto -->
+            <section id="hablamos" class="section-hablamos">
+                <div class="hablamos-overlay"></div>
+                <div class="hablamos-content">
+                    <h2 id="contacto">¡Hablamos!</h2>
+                    <div class="hablamos-info">
+                        <div><i class="fa-brands fa-whatsapp"></i>(+51) 922787599</div>
+                        <div><i class="fa-solid fa-envelope"></i>rodaje360@gmail.com</div>
+                    </div>
+
+                    <form id="contactForm" class="hablamos-form">
+                        <div class="form-row">
+                            <input id="firstName" type="text" placeholder="Nombres" required>
+                            <input id="lastName" type="text" placeholder="Apellidos" required>
+                        </div>
+                        <div class="form-row">
+                            <input id="email" type="email" placeholder="Correo electrónico (opcional)">
+                        </div>
+                        <div class="form-row">
+                            <textarea id="message" rows="4" placeholder="Cuéntanos sobre tu marca" required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <small>¿Cómo te gustaría comunicarte con nosotros?</small>
+                        </div>
+                        <div class="form-row botones-row">
+                            <button id="whatsappBtn" type="button" disabled>WhatsApp</button>
+                            <button id="emailBtn" type="button" disabled>Correo</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-branding">
+                    <div class="rodaje-logo">
+                        <span class="rodaje-text">RODAJE</span>
+                        <span class="rodaje-number">360</span>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h4>SÍGUENOS</h4>
+                    <div class="social-links-container">
+                        <div class="social-item">
+                            <a href="#" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                            <span>Facebook</span>
+                        </div>
+                        <div class="social-item">
+                            <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <span>Instagram</span>
+                        </div>
+                        <div class="social-item">
+                            <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                            <span>TikTok</span>
+                        </div>
+                        <div class="social-item">
+                            <a href="mailto:rodaje360@gmail.com" title="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                            <span>Correo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="footer-copyright">&copy; 2026 Agencia Rodaje 360. Todos los derechos reservados.</p>
+        </footer>
+
+        <!-- WhatsApp Flotante -->
+        <a href="#" class="whatsapp-float" title="Contactar por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
