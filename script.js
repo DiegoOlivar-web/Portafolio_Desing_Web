@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Carrusel de Clientes/Marcas (bucle lento)
     const clientesSwiper = new Swiper('.clientes-carousel', {
-        slidesPerView: 6,
+        slidesPerView: 1,
         spaceBetween: 20,
         loop: true,
         speed: 800,
@@ -105,8 +105,11 @@ document.addEventListener('DOMContentLoaded', () => {
         grabCursor: false,
         allowTouchMove: false,
         breakpoints: {
+            300: { slidesPerView: 1 },
             480: { slidesPerView: 2 },
+            520: { slidesPerView: 3 },
             768: { slidesPerView: 4 },
+            875: { slidesPerView: 5 },
             992: { slidesPerView: 6 }
         }
     });
